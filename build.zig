@@ -4,7 +4,7 @@ const toolbox = @import("toolbox");
 const VerboseBuilder = toolbox.VerboseBuilder;
 
 fn updateWayland(pkg_builder: *VerboseBuilder) !void {
-    const wayland_dep = pkg_builder.verboseDependency("wayland", pkg_builder.getOptimize(), pkg_builder.getTarget());
+    const wayland_dep = pkg_builder.verboseDependencyLazy("wayland", pkg_builder.getOptimize(), pkg_builder.getTarget()) orelse return;
     var wayland_builder = VerboseBuilder.initFromDependency(wayland_dep);
 
     while (try wayland_builder.iterate(&.{"src"})) |entry| {

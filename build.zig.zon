@@ -5,6 +5,9 @@
         .wayland = .{
             .url = "git+https://gitlab.freedesktop.org/wayland/wayland?ref=1.26.0#87cc8a8728a923fc57938faa81ba0e74f34ecdc7",
             .hash = "N-V-__8AAA46JQABKU7sa-6xGUAN44uFsYSUS_w79UVuu7qo",
+            // Only needed to update the headers in wayland/; unpacking it fails
+            // on Windows, where it needs the privilege to create symlinks.
+            .lazy = true,
         },
         .@"wayland-protocols" = .{
             .url = "git+https://gitlab.freedesktop.org/wayland/wayland-protocols?ref=1.50#3eab2dccf4bfdd85c16d312a6c8c8fbc2a6e73a8",
