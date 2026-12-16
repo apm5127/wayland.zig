@@ -11,8 +11,8 @@
             .hash = "N-V-__8AAOM9EQA8SyN285exZO9Ib8FLAhn4cDW7q55sCWMl",
         },
         .toolbox = .{
-            .url = "git+https://github.com/tiawl/toolbox?ref=2.3.1#b91fef3ad72b3a2d2ad8a6eceba00c5d1701d2a6",
-            .hash = "toolbox-2.3.1-kRAu4OOaAAA15_4GKy9PeeZXvdc3s0JQnwUz3cpQe2u9",
+            .url = "git+https://github.com/apm5127/toolbox?ref=zig-0.18#41b645e5e98faa1541f2f2711de0033d55683a4d",
+            .hash = "toolbox-2.3.2-zig.0.18-kRAu4PKaAACPXUFwTgujKaTG8NIDu1OP_bmMgJnWusX1",
         },
     },
     .minimum_zig_version = "0.18.0-dev",
